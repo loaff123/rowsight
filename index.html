@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>RowSight · Theatre sightlines</title>
+    <link rel="icon" href="data:," />
+    <link rel="stylesheet" href="./style.css" />
+    <script type="module" src="./app.mjs"></script>
+  </head>
+  <body>
+    <header>
+      <div class="shell line">
+        <div class="brand">
+          <svg width="38" height="38" viewBox="0 0 40 40" aria-hidden="true">
+            <rect width="40" height="40" rx="10" fill="#202438" />
+            <path d="M6 31H16V25H25V19H34" fill="none" stroke="#fff" stroke-width="3" />
+            <path d="M7 22L32 9" stroke="#ffb655" stroke-width="2" />
+            <circle cx="32" cy="9" r="3" fill="#ffb655" /></svg
+          >RowSight
+        </div>
+        <div class="actions">
+          <select id="sample"></select
+          ><button id="edit"></button><button id="lang"></button>
+        </div>
+      </div>
+    </header>
+    <main class="shell">
+      <div class="intro line">
+        <div>
+          <div id="eyebrow"></div>
+          <h1 id="headline"></h1>
+        </div>
+        <span id="metadata"></span>
+      </div>
+      <div class="workspace">
+        <section class="side">
+          <h2 id="geometry"></h2>
+          <div id="arrangement" class="seg">
+            <button id="staggered"></button><button id="aligned"></button>
+          </div>
+          <p id="mask"></p>
+          <div class="line">
+            <label id="targetLabel" for="target"></label
+            ><input type="number" id="target" min="0" max="5000" required />
+          </div>
+          <input id="slider" type="range" min="0" max="5000" step="1" />
+          <div class="line scale"><span>0</span><span>5,000 mm</span></div>
+          <hr />
+          <h2 id="inverse"></h2>
+          <div class="line">
+            <label id="desiredLabel" for="desired"></label
+            ><input type="number" min="0" max="1000" value="25" required id="desired" />
+          </div>
+          <p id="requirement" aria-live="polite"></p>
+          <button id="apply"></button>
+          <div id="warn" role="alert"></div>
+        </section>
+        <section class="plot">
+          <div class="line">
+            <h2 id="section"></h2>
+            <div class="seg"><button id="low"></button><button id="high"></button></div>
+          </div>
+          <div id="stats" aria-live="polite"></div>
+          <div id="diagram" role="img"></div>
+          <div id="legend"></div>
+          <div class="line inspector">
+            <label for="viewer" id="inspect"></label
+            ><select id="viewer"></select
+            ><button id="worst"></button>
+          </div>
+          <p id="detail"></p>
+        </section>
+      </div>
+      <section class="audit">
+        <div class="line">
+          <h2 id="tableTitle"></h2>
+          <div class="actions">
+            <button id="input"></button><button id="results"></button><button id="svg"></button
+            ><button id="csv"></button>
+          </div>
+        </div>
+        <p id="help"></p>
+        <form id="manual">
+          <label id="levelsLabel" for="levels"></label>
+          <input id="levels" autocomplete="off" /><button id="verify"></button>
+          <div role="alert" id="issue"></div>
+        </form>
+        <div class="scroll" role="region" tabindex="0" id="table"></div>
+      </section>
+      <footer class="line"><span id="note"></span><a href="./LICENSE">MIT</a></footer>
+    </main>
+    <dialog id="dialog" aria-labelledby="editTitle">
+      <h2 id="editTitle"></h2>
+      <p id="schema"></p>
+      <label for="raw">JSON</label>
+      <textarea id="raw" spellcheck="false" rows="14"></textarea>
+      <div id="error" role="alert"></div>
+      <div class="actions"><button id="use"></button><button id="cancel"></button></div>
+    </dialog>
+  </body>
+</html>
