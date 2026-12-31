@@ -1,5 +1,7 @@
 # RowSight
 
+[Try the interactive tool / 在线体验](https://loaff123.github.io/rowsight/)
+
 In a ten-row playhouse, a steady 200 mm rise leaves one sightline 50 mm below a head. Redistributing the platform heights on the same 25 mm grid gives 2.5 mm of clearance in the ideal staggered model. Align the seats and even the best section falls 75 mm short.
 
 RowSight helps venue planners explore which row or rail limits a view, whether a proposed section can improve and how high a point on stage must be to achieve a given gap. All examples are fictional. Use it for concept studies only.
